@@ -2,7 +2,7 @@
 
 # 🌿 AyurCTMS — Ayurveda Clinical Trial Management System
 
-### *Next-Generation 21 CFR Part 11 & AYUSH GCP-Compliant Clinical Research Platform*
+### *Next-Generation Clinical Research Platform designed around 21 CFR Part 11 & AYUSH GCP guidelines*
 
 [![Next.js 15](https://img.shields.io/badge/Next.js-15.2.0-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115.0-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -10,8 +10,8 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 [![Vercel Ready](https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
-[![21 CFR Part 11](https://img.shields.io/badge/FDA_21_CFR_Part_11-Compliant-success?style=for-the-badge&logo=shieldcheck&logoColor=white)](#-regulatory-standards--compliance)
-[![AYUSH GCP](https://img.shields.io/badge/AYUSH_GCP-Certified_Architecture-blue?style=for-the-badge)](#-regulatory-standards--compliance)
+[![21 CFR Part 11](https://img.shields.io/badge/FDA_21_CFR_Part_11-Aligned-success?style=for-the-badge&logo=shieldcheck&logoColor=white)](#-regulatory-standards--compliance)
+[![AYUSH GCP](https://img.shields.io/badge/AYUSH_GCP-Aligned_Architecture-blue?style=for-the-badge)](#-regulatory-standards--compliance)
 
 <br />
 
